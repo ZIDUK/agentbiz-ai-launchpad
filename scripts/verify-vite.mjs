@@ -38,4 +38,4 @@ try {
   await browser?.close();
   await Promise.all(servers.map(server => server.close()));
   fs.rmSync(root, { recursive: true, force: true });
-}
+};
